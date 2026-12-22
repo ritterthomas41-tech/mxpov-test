@@ -5,11 +5,11 @@
 #tourne{display:none;position:fixed;inset:0;z-index:20;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#17181c;color:#fff;font:700 24px sans-serif}#tel{width:54px;height:92px;border:5px solid #ff6a13;border-radius:10px;animation:tourne 1.6s ease-in-out infinite}
 @keyframes tourne{0%,25%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}@media (orientation:portrait) and (pointer:coarse){#tourne{display:flex}}</style></head>
 <body><canvas id="jeu" tabindex="-1"></canvas><div id="tourne"><div id="tel"></div>ROTATE YOUR PHONE</div><div id="charge">LOADING...<div id="barre"><div id="plein"></div></div></div>
-<script src="Build/1de9fa4ccadf96857f11da49dc9d8a0f.loader.js"></script>
+<script src="Build/3f17b6d350e52a5a5f3e9ceb328dbd0c.loader.js"></script>
 <script>
 // les flèches et Espace ne font pas défiler la page autour du jeu
 addEventListener("keydown",e=>{if(["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"," "].includes(e.key))e.preventDefault()},{passive:false});
 addEventListener("contextmenu",e=>e.preventDefault());
 addEventListener("touchend",()=>{try{screen.orientation.lock("landscape").catch(()=>{})}catch(e){}},{once:true});
-createUnityInstance(document.getElementById("jeu"),{dataUrl:"Build/b3eaadb7cca4774750ae14431f907f9c.data",frameworkUrl:"Build/aaa5670df54bb1c0ab23548b07ed0c69.framework.js",codeUrl:"Build/41b67c3420616bdd7261189657ca0644.wasm",streamingAssetsUrl:"StreamingAssets",companyName:"Game and Disc",productName:"MX POV",productVersion:"1.0_22-12_16h03"},p=>{document.getElementById("plein").style.width=100*p+"%"}).then(()=>{document.getElementById("charge").remove()}).catch(m=>alert(m));
+createUnityInstance(document.getElementById("jeu"),{dataUrl:"Build/16349270a0758ee2c3d4009fd190ce11.data",frameworkUrl:"Build/aaa5670df54bb1c0ab23548b07ed0c69.framework.js",codeUrl:"Build/b3d3de965cce568bebf53a7786525e57.wasm",streamingAssetsUrl:"StreamingAssets",companyName:"Game and Disc",productName:"MX POV",productVersion:"1.0_22-12_17h39"},p=>{document.getElementById("plein").style.width=100*p+"%"}).then(()=>{document.getElementById("charge").remove()}).catch(m=>alert(m));
 </script></body></html>
