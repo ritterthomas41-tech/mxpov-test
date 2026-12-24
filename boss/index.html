@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>MX POV - boss</title></head><body style="background:#17181c">
+<script>
+// Page d essai : le même jeu que ../, mais la course démarre juste avant le boss. Rien n est enregistré, rien n est compté dans les statistiques.
+fetch("../index.html", { cache: "no-store" }).then(r => r.text()).then(h => {
+  const url = "http://localhost/?essai=-depart,14150,-toutdebloque,-sanspause,";
+  h = h.replace(/<script>if\(!location\.search\.includes\("suivibanc"\)\).*?<\/script>/, "")
+       .replace('<meta charset="utf-8">', '<meta charset="utf-8"><base href="../"><script>Object.defineProperty(document,"URL",{configurable:true,get:()=>"' + url + '"})<\/script>');
+  document.open(); document.write(h); document.close();
+});
+</script></body></html>
